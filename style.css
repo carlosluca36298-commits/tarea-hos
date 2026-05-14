@@ -1,0 +1,307 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+:root {
+    --color-primario:#673de6 /* color primario*/
+    --font-family: "DM Sans", sans-serif;/*estilo de la fuente*/
+    --text-align: left;     /* izquierda*/
+    --text-align: center;   /* centrado */
+    --text-align: right;    /* derecha */
+    /*justify-content se usa con Flexbox para definir cómo se acomodan los elementos en el eje horizontal (o principal).*/
+    --justify-content: flex-start;   /* izquierda (por defecto) */
+    --justify-content: center;       /* centrado */
+    --justify-content: flex-end;     /* derecha */
+    --justify-content: space-between;/* espacio entre elementos */
+    --justify-content: space-around; /* espacio alrededor */
+    --justify-content: space-evenly; /* espacio uniforme */
+    --display: block;/*Ocupa todo el ancho Empieza en nueva línea */
+    --display:inline; /*Ocupa solo su contenido No genera salto de línea */
+    --display:inline-block;/*Está en línea Pero permite ancho y alto */
+    --display:flex; /*Permite organizar elementos fácilmente */
+    --color: ;/*color de la fuente*/
+    --height: ;/* sirve para definir la altura de un elemento.*/
+    --width: ;/* el ancho del elemento*/
+    --background-color: #673de6;/*color de fondo*/
+    --padding: px;/*es el espacio interno de un elemento: separa el contenido del borde.*/
+    --border-radius: px;/*sirve para redondear las esquinas de un elemento.*/
+    --margin: px;/*es el espacio externo de un elemento, o sea, la separación con otros elementos.*/
+    --text-align: ;/*Sirve para alinear el texto dentro de un contenedor.*/
+    --position:top, right, bottom, left;/* position sirve para definir cómo se coloca un elemento en la página y si puede moverse con coordenadas */
+    --box-shadow: desplazamientoX, desplazamientoY, difuminado, colorr; /*Sirve para agregar una sombra a un elemento (div, botón, tarjeta, etc.). */
+    --gap: /*gap se usa para definir el espacio entre elementos dentro de un contenedor. Funciona principalmente con Flexbox y Grid.*/ 
+    --opacity: valor; /*sirve para controlar la transparencia de un elemento.*/
+    --z-index: valor ;/*sirve para controlar la profundidad de los elementos, o sea quién queda encima o debajo cuando se superponen. */
+    --font-weight:valor ;/* Controla el grosor de la letra. ej:font-weight: normal;
+font-weight: bold; font-weight: 100; font-weight: 400; font-weight: 700; */
+    --font-size: valor en px ;  /*Controla el tamaño del texto.*/
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "DM Sans", sans-serif;
+    
+    }
+
+body {
+    height: 500vh;
+}
+.img-logo {
+  width:80px ;
+  background-color: transparent;
+}
+.button-menu {
+  position: absolute;
+  background-color: transparent;
+  border: none;
+  font-size: 23px;
+  margin-left: 950px;
+  margin-top: -52px;
+}
+
+.button-ia {
+  position: absolute;
+  width:210px ;
+  height: 37px;
+  background-color: transparent;
+  border-radius: 20px;
+  margin-left: 700px;
+  margin-top: -54px;
+  border: 1px solid blue,;
+}
+
+.span-ia {
+  font-size: 14px;
+  margin-left: 20px;
+  text-align: center;
+}
+.video-hostinger {
+  height: 650px;
+  width: 650px;
+  padding: 50px;
+}
+
+.img-ia {
+  position: absolute;
+  width: 37px;
+  height: 26px;
+  margin-top: -4px;
+  right: 160px;
+
+}
+
+.seccion-contenedor{
+    display: block;
+    gap: 30px;
+    padding: 80px;
+    margin: auto;
+    width: 80%;
+}
+
+.logo-titulo {
+    font-size: 20px;
+    display: flex;
+    justify-content: left;
+    margin-top: 15px;
+    margin-left: 10px;
+    
+    
+}
+
+.content-nav{
+position: fixed;
+height:62px;
+width:1058px;
+background-color: white;
+box-shadow: 0px 0px 10px gray;
+
+}
+.logo-menu {
+    color: rgb(2, 2, 2);
+    font-size: 15px;
+    margin-left: 950px;
+    position: relative;
+    top: -25px;
+    background: transparent;
+    
+}
+
+.pagina-principal {
+    background-color: rgb(243, 239, 239);
+}
+
+.contenedor{
+    text-align: center;
+    justify-content: space-between;
+    display: block;
+    color: white;
+    height: 217px;
+    width: 678px;
+    background-color: #673de6;
+    color: white;
+    padding: 20px;
+    border-radius: 30px;
+    margin-bottom: 20px;
+    text-align:left;
+    
+}
+.h2-article {
+    font-size: 24px;
+    margin-bottom: 10px;
+    
+    
+} 
+
+.parrafo-1 {
+    font-size: 16px;
+    opacity: 0.9;
+    margin-bottom: 25px;
+    line-height: 1.4;
+}
+
+.parrafo-desde {
+    font-size: 15px;
+    margin-top: -20px;
+}
+span {
+    font-size: 20px;
+    
+}
+.parrafo-probalo {
+    font-size: 24px;
+}
+
+.h3-section2{
+    font-size: 16px;
+    background-color:#d9dbff ;
+    border-radius: 50px;
+    text-align: center;
+    width: 200px;
+    margin-left: 220px;
+    margin-top: 80px;
+    padding: 5px;
+    }
+
+.h1-section3 {
+    text-align: center;
+    font-size: 48px;
+    margin-top: 30px;
+    
+    
+}
+
+.enlace-div-trus {
+    display: flex;
+    margin-left: 120px;
+    
+}
+
+.enlace-trustpilot{
+    
+    color: #333;
+    text-decoration: none;
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.logito-estrellas {
+    margin-top: -2px;
+    color: green;
+}
+
+.parrafo-seguidores {
+    margin-top: 2px;
+}
+.tittle-kodee {
+    display: flex;
+    font-size: 16px;
+    padding: 20px;
+
+}
+.x-kodee {
+    transform: scale(1.3); 
+    display: flex;
+    background-color: white;
+    margin-left: 310px;
+    margin-top: -40px;
+    border: none;
+    border-radius: 10px;
+    opacity: 40%;
+
+    
+    
+}
+
+
+.hola-kodee {
+    font-size: 20px;
+    text-align: center;
+
+}
+
+.cuadro-kodee {
+    background-color: #e1e0e6;
+    height: 75vh;
+    width: 360px;
+    box-shadow: 0 0 12px #1d1e2029;
+    border-radius: 20px;
+    text-align: center;
+    justify-content: center;
+}
+
+.subtitulo-ayuda {
+    font-size: 16px;
+    font-weight: 300;
+    letter-spacing: 2px; 
+    padding: 10px;
+}
+.button-ayuda {
+    font-size: 15px;
+    font-weight: 300;
+    letter-spacing: 1px; 
+    text-decoration: underline;
+    border: none;
+    background-color: transparent;
+    padding: 5px;
+
+}
+ul {
+    list-style-type: none; /* Elimina los puntos por completo */
+}
+
+.flecha {
+    width: 15px; 
+    height: auto;
+   
+}
+
+input{
+    width: 320px;
+    height: 137px;
+    border-radius: 20px;
+    padding: 10px ;
+    border:none ;
+
+}
+.button-textarea {
+    display: flex;
+    border: none;
+    background-color: transparent;
+    margin-left:290px ;
+    margin-top:-25px ;
+}
+.info-textarea {
+    display: flex;
+    justify-content: center;
+    padding: 9PX;
+    font-weight: 180;
+    font-size: 13px;
+
+}
+.icono-h__ia {
+    height: 15%;
+    width: 15%;
+    color: #673de6;
+}
+
